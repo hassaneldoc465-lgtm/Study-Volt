@@ -1,0 +1,18 @@
+{
+  "name": "study-volt",
+  "version": "2.0.0",
+  "description": "Study Volt V2 \u2014 Medical Sci-Fi Study Timer (Native Android APK via Capacitor)",
+  "private": true,
+  "scripts": {
+    "sync": "cap sync android",
+    "open": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/local-notifications": "^6.1.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Study Volt",
+  "short_name": "Study Volt",
+  "description": "تايمر مذاكرة بركاني متوهّج بتشققات الطاقة، 4 أوضاع تركيز، 50 مستوى، مؤقت صلاة بصوت أقم الصلاة، وعالم كسر القيود.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#07080c",
+  "theme_color": "#07080c",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

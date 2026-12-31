@@ -1,0 +1,16 @@
+{
+  "appId": "com.studyvolt.app",
+  "appName": "Study Volt",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#020305",
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_launcher",
+      "iconColor": "#38bdf8"
+    }
+  }
+}
